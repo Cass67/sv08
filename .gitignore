@@ -6,3 +6,7 @@ moonraker-obico-update.cfg
 # package blobs
 *.deb
 *.deb.*
+
+# embedded git repos (cloned separately upstream)
+sv08
+Previous_Demon_Macros
