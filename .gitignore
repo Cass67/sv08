@@ -10,3 +10,7 @@ moonraker-obico-update.cfg
 # embedded git repos (cloned separately upstream)
 sv08
 Previous_Demon_Macros
+
+# local backups made before edits
+*.bak-*
+*.bkp-*

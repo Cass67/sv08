@@ -31,6 +31,9 @@ default_metadata_parser_timeout = 30
 [update_manager]
 enable_auto_refresh = False
 
+[update_manager klipper]
+pinned_commit = e6c3e65fd583f2759f60dbec20a559e45d08fbd3
+
 [update_manager mainsail-config]
 type = git_repo
 primary_branch = master

@@ -1,0 +1,4 @@
+#!/bin/bash
+f=$(curl -s "localhost:7125/printer/objects/query?virtual_sdcard=file_path" | python3 -c 'import json,sys; print(json.load(sys.stdin)["result"]["status"]["virtual_sdcard"]["file_path"] or "")')
+[ -f "$f" ] && (nohup cat "$f" > /dev/null 2>&1 &)
+exit 0
